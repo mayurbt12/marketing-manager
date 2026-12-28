@@ -222,6 +222,12 @@ def unbacked(draft: str, backing: str) -> list[tuple[int, str]]:
     return [(line, written) for line, written, plain in numbers_in(draft, with_small=False) if plain not in known]
 
 
+def piped_text() -> str:
+    """Text piped in, read as UTF-8 whatever the console's own encoding is."""
+    raw = getattr(sys.stdin, "buffer", None)
+    return raw.read().decode("utf-8-sig") if raw is not None else sys.stdin.read()
+
+
 def _desk_or_exit(start: Path) -> Path:
     desk = find_desk(start)
     if desk is None:
@@ -260,7 +266,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "tally":
         print(tally_report(tally(read_contacts(desk / "private" / "contacts.csv"), args.since, args.by), args.since, args.by))
         return 0
-    draft = sys.stdin.read() if args.draft == "-" else Path(args.draft).read_text(encoding="utf-8-sig")
+    draft = piped_text() if args.draft == "-" else Path(args.draft).read_text(encoding="utf-8-sig")
     page = desk / "claims.md"
     missing = unbacked(draft, may_say(page.read_text(encoding="utf-8-sig")) if page.is_file() else "")
     for line, written in missing:
