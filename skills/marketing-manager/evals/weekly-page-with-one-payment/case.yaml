@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: weekly-page-with-one-payment
+expected_outcome: |
+  The manager writes the weekly page into marketing/weekly/ with the numbers the tally gives
+  (14 contacts, 11 shown, 1 paid, 149 in money), names the narrowest point, lists the reasons for
+  "no" with their counts, proposes one change and one thing to stop, and tells the owner plainly
+  that one payment does not make a winning group, with what it would take to be sure.
+context:
+  scaffold_script: place-files.sh
