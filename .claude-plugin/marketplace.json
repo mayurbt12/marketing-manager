@@ -1,0 +1,15 @@
+{
+  "name": "marketing-manager",
+  "description": "Marketplace for the marketing-manager plugin: a standing AI marketing manager for any product, for Claude Code.",
+  "owner": {
+    "name": "mayurbt12",
+    "url": "https://github.com/mayurbt12"
+  },
+  "plugins": [
+    {
+      "name": "marketing-manager",
+      "source": "./",
+      "description": "A standing AI marketing manager for any product: a desk in the project, a daily check-in, a weekly page and a month judged against the target. It prepares; the owner sends, posts and decides."
+    }
+  ]
+}

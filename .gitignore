@@ -1,0 +1,17 @@
+# Private notes for AI sessions on the maintainer's machine. Never commit.
+CLAUDE.md
+
+# Local Claude Code state.
+.claude/
+
+# Python.
+__pycache__/
+.pytest_cache/
+
+# Results of `claude plugin eval`.
+skills/marketing-manager/evals/results/
+
+# Operating system files.
+.DS_Store
+Thumbs.db
+.ruff_cache/
