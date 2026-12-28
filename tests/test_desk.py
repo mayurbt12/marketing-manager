@@ -169,5 +169,16 @@ def test_claims_reads_piped_text(project: Path, monkeypatch: pytest.MonkeyPatch,
     assert "5,000" in capsys.readouterr().out
 
 
+def test_piped_text_is_read_as_utf8_whatever_the_console(project: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]) -> None:
+    import io
+
+    run("init")
+    console = io.TextIOWrapper(io.BytesIO("Only ₹1,999 a month.".encode("utf-8")), encoding="cp1252")
+    monkeypatch.setattr("sys.stdin", console)
+    capsys.readouterr()
+    assert run("claims", "-") == 1
+    assert "1,999" in capsys.readouterr().out
+
+
 def test_commands_that_need_a_desk_say_so(project: Path) -> None:
     assert run("tally") == 1

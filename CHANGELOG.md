@@ -2,6 +2,15 @@
 
 Every release is listed here, newest first. Version numbers follow semantic versioning.
 
+## 0.1.1 - 2026-12-28
+
+Two faults found on the first real use, a few hours after 0.1.0.
+
+- The test case `first-day-small-kitchen` now ships its `CLAUDE.md`, the project's rule that only
+  the owner writes to customers. The repo's ignore list had kept every file of that name out.
+- `desk.py claims -` reads piped text as UTF-8. On a Windows console a currency sign was read
+  wrongly, and "₹1,999" was reported as "999".
+
 ## 0.1.0 - 2026-12-28
 
 First version. An early release: read "Known limits" in the README.

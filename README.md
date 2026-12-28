@@ -115,7 +115,7 @@ As a plugin the command is `/marketing-manager:marketing-manager`.
 
 ## How it was tested
 
-**The script** has 15 tests: `python -m pytest tests`.
+**The script** has 16 tests: `python -m pytest tests`.
 
 **The manager** was tried in eight runs. In each, a fresh session got the skill, a product's
 folder and one message from the owner, who then could not be asked anything.
@@ -133,6 +133,11 @@ stood anywhere on the desk. The desk had no place for the buyer's steps. Several
 read two ways. These were repaired, and the three invented cases were run again: 8 of 8 points,
 7 of 8, and 8 of 8. The point that failed: the count line left out the money so far. That rule
 is tighter now.
+
+After the release, on the same day: the plugin was installed from GitHub with the command above,
+on one Windows machine, and the first real desk was made with the installed copy. That use found
+two faults, repaired in 0.1.1: a test case had shipped without one of its files, and text piped
+to the script lost its currency sign on a Windows console.
 
 What was not done:
 
