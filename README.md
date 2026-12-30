@@ -7,8 +7,9 @@ week whether money came and what to change.
 
 It prepares. You send, post, pay and decide.
 
-> **Version 0.1.0 is an early release.** It has been tried in eight test runs on five products,
-> not yet through a real month of selling. Read [How it was tested](#how-it-was-tested) and
+> **Version 0.2.0 is an early release.** Version 0.1.0 was tried in eight test runs on five
+> products, not yet through a real month of selling. The content rules, new in 0.2.0, have not been
+> through a test run. Read [How it was tested](#how-it-was-tested) and
 > [Known limits](#known-limits).
 
 ## What it is, and what it is not
@@ -37,6 +38,11 @@ tomorrow needs, checks each draft against what you may say in public, and gives 
 ```
 Today 5 contacts, 1 paid. So far 18 contacts, 2 paid, 3,998 against the target of 10,000 by the 31st.
 ```
+
+**A content strategy before the first post.** One page: who, three kinds of posts, the first
+second, the rhythm, what is counted. A film is measured and checked as a finished file before you
+see it, and the manager says what it cannot see or hear. Posts are judged after 20 or more, by the
+platform's own numbers.
 
 **A weekly page.** The numbers, the step where the most buyers are lost, the reasons for "no"
 with their counts, one change and one thing to stop. A count that rests on fewer than five cases
@@ -72,6 +78,7 @@ project, `marketing/` unless you choose another.
 | `desk.md` | The one number and its date, the plan, what the manager is allowed to do, what waits on you |
 | `context.md` | The product in brief, every line with its source |
 | `claims.md` | What may be said in public, each with its source |
+| `content-strategy.md` | One page, written before the first post, and the posts so far with their numbers |
 | `learnings.md` | What was found out, with the evidence and how many cases |
 | `corrections.md` | Every correction you gave. The ones that repeat become standing rules |
 | `log.md` | One line a run |
@@ -139,9 +146,15 @@ on one Windows machine, and the first real desk was made with the installed copy
 two faults, repaired in 0.1.1: a test case had shipped without one of its files, and text piped
 to the script lost its currency sign on a Windows console.
 
+Version 0.2.0 adds the content rules, the rule about the owner's signed-in browser, the reading of a
+post's numbers on the next day, and the folding in of notes. They come from the manager's first days
+of work and from the sources named beside them. The 16 tests of the script pass, and the film
+commands were tried on three made-up films. No session has been tested with the new rules.
+
 What was not done:
 
-- The last small repairs were not run again.
+- The new rules of 0.2.0 were not tried in a test run.
+- The last small repairs of 0.1.0 were not run again.
 - No run without the skill, so nothing here shows how much the skill adds.
 - No test of whether the skill starts by itself from a plain question.
 - One model, one Windows machine.
@@ -163,6 +176,8 @@ The three invented cases are in `skills/marketing-manager/evals/`.
 - **The ways to sell are few:** by hand to people you can meet, to people who already search
   online, to people who must be told, and on a marketplace. The evidence behind them is founders'
   own accounts, mostly of software, mostly from the United States.
+- **It may not hear or watch a film as you do.** It measures the file, looks at single pictures and
+  says what nobody has judged yet. Your ear and eye decide.
 - **The limits are instructions.** See [The limits](#the-limits).
 
 ## Credits

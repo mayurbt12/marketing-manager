@@ -66,3 +66,5 @@ Corrections the owner gave more than once, in their words, with the date.
 ## Assumed, not confirmed
 
 ## Notes for the next session
+
+The next run first moves each note into the section or the file it belongs to, then removes it here.

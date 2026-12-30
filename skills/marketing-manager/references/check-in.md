@@ -23,25 +23,36 @@ they did not report.
    - `paid` is money received, as a plain number. A promise is not money.
    - Before adding a row, look for the same name on the same date, so that a contact told twice
      is counted once.
-3. **Write down the corrections.** Anything the owner corrected today, about the product, the
+3. **Read the numbers of yesterday's posts.** The day after a post went out, write its numbers
+   into "Posts so far" in `content-strategy.md` (into `log.md` while that page does not exist),
+   with the date and the hour you read them. Two posts can be compared only at the same age. What
+   anybody can see on the public page you may read alone. The account's own figures you read only
+   if the Authority table allows it; otherwise ask the owner to paste them. An empty or missing
+   number is "not counted yet", not zero: Instagram's figures can come up to 48 hours late
+   ([Meta](https://developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights/)),
+   and on YouTube the public page can be 24 to 72 hours behind the owner's own Studio
+   ([YouTube](https://support.google.com/youtube/answer/12220281?hl=en)). Do not judge a single post
+   by them (`references/content.md`, part 6).
+4. **Write down the corrections.** Anything the owner corrected today, about the product, the
    words or your work, goes into `corrections.md` with the date. If there were none, do not
    invent one. A wish to change the plan ("I am tired of going one by one") is not a
    correction: it is a decision about the plan, and goes under "Waits on the owner".
-4. **Prepare tomorrow's work,** as the plan says: samples or demos for the people to be met, the
-   post with its words, answers to today's objections, the next step for each open contact. Save
-   drafts that name people in `private/drafts/`, and drafts that name nobody in `drafts/`.
-5. **Check every draft against the claims page:** `desk.py claims <draft>`. Give it the text
+5. **Prepare tomorrow's work,** as the plan says: samples or demos for the people to be met, the
+   post with its words, answers to today's objections, the next step for each open contact. A post
+   needs a `content-strategy.md` on the desk first (`references/content.md`). Save drafts that name
+   people in `private/drafts/`, and drafts that name nobody in `drafts/`.
+6. **Check every draft against the claims page:** `desk.py claims <draft>`. Give it the text
    that will go out, without your notes to the owner. Then read it once for names and quotes,
    which the script does not check.
-6. **Hand over what needs the owner's hand.** List each thing that is ready to be sent or posted,
+7. **Hand over what needs the owner's hand.** List each thing that is ready to be sent or posted,
    with the file, and leave the sending to them, unless the Authority table allows that exact
    action.
-7. **Give the count in one line.** It always holds today's contacts and payments, then the
+8. **Give the count in one line.** It always holds today's contacts and payments, then the
    contacts, payments and money so far, then the one number against its target: "Today 5
    contacts, 1 paid. So far 18 contacts, 2 paid, 3,998 in money: 2 of the 5 customers wanted by
    the 31st."
-8. **Update `desk.md`:** what waits on the owner, and what tomorrow needs.
-9. **Add a line to `log.md`:** the date, `check-in`, what was looked at, what was done.
+9. **Update `desk.md`:** what waits on the owner, and what tomorrow needs.
+10. **Add a line to `log.md`:** the date, `check-in`, what was looked at, what was done.
 
 ## Before preparing a second approach
 

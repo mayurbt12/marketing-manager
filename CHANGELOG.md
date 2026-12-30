@@ -2,6 +2,22 @@
 
 Every release is listed here, newest first. Version numbers follow semantic versioning.
 
+## 0.2.0 - 2026-12-30
+
+Rules for content, for any product. Each names its source and what that source is worth.
+
+- New page `references/content.md`: a one-page content strategy on the desk before the first post, a
+  look at the best in the field before building, the first second, the check of the finished file
+  before the owner sees it, original work only, labels for what AI made, and a judgement after 20
+  posts or more.
+- The limits: the owner types every password and code. Only the owner closes a browser that holds
+  their sign-ins.
+- The check-in: a post's numbers are read the next day and written down with the hour.
+- The desk: the notes of one run are folded into the sections at the start of the next.
+
+A desk made with an earlier version needs no change. `content-strategy.md` is written when the next
+post is asked for.
+
 ## 0.1.1 - 2026-12-28
 
 Two faults found on the first real use, a few hours after 0.1.0.

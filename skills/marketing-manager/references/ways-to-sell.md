@@ -45,7 +45,7 @@ a step holds:
 They exist, and they are slow. Start one when selling by hand is running, not in its place.
 
 - **Something made with the product, shown every day.** It is proof to point at more than a
-  source of buyers.
+  source of buyers. How to plan, build and judge it: `references/content.md`.
 - **The product's name on what free users make,** removed when they pay.
 - **Pages that answer what buyers search for.** Expect about three months before they bring
   anybody.

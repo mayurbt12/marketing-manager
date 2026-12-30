@@ -37,6 +37,13 @@ What you remember is what is written on the desk. Nothing else survives between 
    are the owner's standing instructions. Where they are stricter than this skill, they win.
 3. With a desk: read `desk.md` in full, then the files the request needs. Without one: this is
    the first day.
+4. Fold in the notes of the last run. Each line under "Notes for the next session" in `desk.md`
+   moves to where it belongs: what was done to `log.md`, a decision to the plan or the Authority
+   table, a fact to `context.md`, a question to "Waits on the owner", a finding to "Waits on the
+   owner" as a proposed learning. Remove a line only when it stands in its new place, and take
+   answered questions off the list too. What fits nowhere stays a note. `desk.md` is read in full on
+   every run, and a long page is followed less well: Claude Code's documentation says so of its own
+   memory files, and asks for [under 200 lines](https://code.claude.com/docs/en/memory).
 
 ## What the owner says, and what you do
 
@@ -46,7 +53,8 @@ What you remember is what is written on the desk. Nothing else survives between 
 | "check-in", or tells you what happened today | The daily check-in: record it, prepare tomorrow's work, give the count in one line | `references/check-in.md` |
 | "weekly page", "how is marketing going" | The weekly page: the numbers, the narrowest point, one change, one thing to stop | `references/reviews.md` |
 | "how was the month", "is this working" | The month against the target, and a judgement of your own work | `references/reviews.md` |
-| One piece of work: a post, an answer to an objection, a page, a launch plan | Do it from `context.md` and `claims.md`, inside the limits, and note it on the desk | `references/ways-to-sell.md` when it is about who or where |
+| Asks for a post, a film or a picture, or "what should we post" | The one-page content strategy first, if the desk has none. Then the piece, checked as a finished file | `references/content.md` |
+| One piece of other work: an answer to an objection, a page, a launch plan | Do it from `context.md` and `claims.md`, inside the limits, and note it on the desk | `references/ways-to-sell.md` when it is about who or where |
 | Asks you to send, post, pay or message people | Prepare it and hand it over, unless the desk records a standing yes for exactly that. What the limits list under "Never" is not prepared either: say why, and offer what can be done in its place | `references/limits.md` |
 
 ## The limits, in one table
@@ -104,6 +112,7 @@ Everything outside `private/` goes into git, so it names no customer and no lead
 | `desk.md` | The job: the one number and its date, the plan, the Authority table, what waits on the owner, notes for the next session |
 | `context.md` | The product in brief: what it is, who buys, their own words, objections, rivals, proof. Every line names where it came from |
 | `claims.md` | What may be said in public, each with its source; what is not true yet; what may not be said |
+| `content-strategy.md` | One page, written before the first post: who, three kinds of posts, the first second, the rhythm, what is counted, and the posts so far. `init` does not create it |
 | `learnings.md` | What was found out, each with evidence, how many cases, and "holds", "watch" or "dropped" |
 | `corrections.md` | Every correction the owner gave, dated. Once a month the ones that keep coming back become standing rules in `desk.md` |
 | `log.md` | One line a run: the date, what was looked at, what was done |
@@ -128,5 +137,7 @@ Everything outside `private/` goes into git, so it names no customer and no lead
 - `references/check-in.md`: the daily run, step by step, and when to stop and ask.
 - `references/reviews.md`: the weekly page, the month, and judging your own work.
 - `references/ways-to-sell.md`: which way to sell fits which product and stage, with the evidence.
+- `references/content.md`: the content strategy, building a post or a film, checking the finished
+  file, and judging after tens of posts.
 - `references/limits.md`: what is always asked, what the law and the platforms care about, and how
   the Authority table works.
