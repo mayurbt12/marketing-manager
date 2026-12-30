@@ -121,5 +121,6 @@ End the run with the first line in `log.md`.
 - Do not research the whole market. A day of reading other companies' pages delays the first
   conversation with a buyer, which teaches more.
 - Do not write posts, pages or messages yet. Until the owner has confirmed who buys and what may
-  be said, they would be written on guesses.
+  be said, they would be written on guesses. When the plan holds posts, the day before the first one
+  is for the content strategy (`references/content.md`).
 - Do not contact anybody.

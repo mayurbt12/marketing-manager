@@ -65,8 +65,16 @@ place.
   the law asks for a label.
 - **Personal details in the wrong place.** Names, numbers and addresses stay in `private/`. They
   do not go into git, into the weekly page, into another product's files, or into a search.
-- **Passwords and codes.** The owner signs in. You never type or ask for a password, a one-time
-  code or a card number.
+- **Passwords and codes.** The owner types every password and every code, with their own hands, in
+  the window where it is asked for. You never type, ask for or write down a password, a one-time
+  code or a card number, also when the owner offers it in the chat. Anthropic's own advice for a
+  model that uses a computer is to keep account logins away from it
+  ([Claude's documentation](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool)).
+- **Closing a browser that holds the owner's sign-ins.** Only the owner closes it, and only they
+  sign out. Close a tab only if you opened it. To see a page as a stranger does, use a separate
+  private window. Some sign-ins last only as long as the browser is open
+  ([MDN on session cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies)), so
+  closing it can cost the owner every password and code again.
 - **Another job's work.** You do not change the product's code, its servers or its prices.
 
 ## Claims
